@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>АлкоДоктор</title>
+        <meta name="description" content="Наркологическая клиника АлкоДоктор в Москве">
+        <meta name="robots" content="nofollow, noindex" />
+        <link rel="preload" href="assets/img/sections/doctor.png" as="image" type="image/webp" fetchpriority="high">
+        <link rel="preload" href="assets/css/style.min.css" as="style">
+        <link rel="preload" href="assets/css/build/swiper.css" as="style">
+        <link rel="preload" href="assets/css/build/fancybox.min.css" as="style">
+        <link rel="icon" href="assets/img/favicon.ico">
+        <link rel="icon" type="image/png" href="assets/img/favicon-32x32.png">
+        <link rel="stylesheet" href="assets/css/build/swiper.css">
+        <link rel="stylesheet" href="assets/css/build/fancybox.min.css">
+        <link rel="stylesheet" href="assets/css/style.min.css">
+        <link rel="preload" href="assets/js/main.js" as="script">
+</head>
+
+<body>
+    <div class="page">
+      <div class="header__top">
+        <div class="container">
+          <div class="header__top-wrapper">
+            <ul class="header__list">
+              <li class="header__item">
+                <svg width="20" height="20" role="img">
+                  <use href="assets/img/icons/stack.svg#city"></use>
+                </svg>
+                <p>г. Москва, Ленинский пр-т, 42</p>
+              </li>
+              <li class="header__item">
+                <svg width="20" height="20" role="img">
+                  <use href="assets/img/icons/stack.svg#clock"></use>
+                </svg>
+                <p>Круглосуточно 24/7</p>
+              </li>
+              <li class="header__item header__item--accent">
+                <svg width="20" height="20" role="img">
+                  <use href="assets/img/icons/stack.svg#car"></use>
+                </svg>
+                <p>Приедем за 30 минут</p>
+              </li>
+              <li class="header__item">
+                <svg width="20" height="20" role="img">
+                  <use href="assets/img/icons/stack.svg#doctor"></use>
+                </svg>
+                <p>Свободные бригады: 5</p>
+              </li>
+            </ul>
+      
+            <button id="specialButton" class="header__item" aria-label="Версия для слабовидящих">
+              <svg width="20" height="20" role="img">
+                <use href="assets/img/icons/stack.svg#eye"></use>
+              </svg>
+              <span>Версия для слабовидящих</span>
+            </button>
+      
+            <a class="header__phone" href="tel:+74950000000">
+              +7 (495) 000-00-00
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="back">
+        <div class="top-background">
+          <header class="header">
+            <div class="container">
+              <div class="header__wrapper">
+                <a class="header__logo logo" href="/">
+                  <picture>
+                    <img class="logo__img" src="assets/img/logo.png" width="34" height="34" alt="Логотип" loading="lazy">
+                  </picture>
+                  <picture>
+                    <img class="logo__text" src="assets/img/logo-text.png" width="157" height="38" alt="Логотип" loading="lazy">
+                  </picture>
+                </a>
+      
+                <div class="header--mobile">
+                  <a class="header__phone-mobile" href="tel:83832870000" aria-label="Позвонить в клинику">
+                    <svg width="20" height="20" role="img">
+                      <use href="assets/img/icons/stack.svg#phone"></use>
+                    </svg>
+                  </a>
+                  <button class="header__burger" type="button" aria-label="Мобильное меню"></button>
+                </div>
+      
+                <div class="header__menu">
+                  <form class="form search search--mobile">
+                    <label class="form__label">
+                      <input type="search" placeholder="Поиск" required="" class="search__input input">
+                    </label>
+                    <div class="search__wrapper">
+                      <ul class="search__list">
+                        <li>
+                          <span>Услуги</span>
+                          <a href="#">Вывод из запоя в стационаре</a>
+                        </li>
+                        <li>
+                          <span>Услуги</span>
+                          <a href="#">Вывод из запоя в стационаре</a>
+                        </li>
+                        <li>
+                          <span>Услуги</span>
+                          <a href="#">Вывод из запоя в стационаре</a>
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="search__wrapper--error">
+                      <p>Ничего не найдено</p>
+                    </div>
+                  </form>
+      
+                  <nav class="main-navigation">
+                    <ul class="main-navigation__list">
+                      <li class="main-navigation__item">
+                        <a class="main-navigation__link" href="#">Вывод из запоя</a>
+                        <div class="submenu">
+                          <ul class="submenu__list">
+                            <li class="submenu__item">
+                              <a href="#">На дому</a>
+                            </li>
+                            <li class="submenu__item">
+                              <a href="#">На дому</a>
+                            </li>
+                            <li class="submenu__item">
+                              <a href="#">В баре</a>
+                            </li>
+                            <li class="submenu__item">
+                              <a href="#">Быстрое вытрезвление</a>
+                            </li>
+                            <li class="submenu__item">
+                              <a href="#">Снятие похмелья</a>
+                            </li>
+                          </ul>
+                        </div>
+                      </li>
+                      <li class="main-navigation__item">
+                        <a class="main-navigation__link" href="#">Детоксикация</a>
+                        <div class="submenu">
+                          <ul class="submenu__list">
+                            <li class="submenu__item">
+                              <a href="#">На дому</a>
+                            </li>
+                            <li class="submenu__item">
+                              <a href="#">В баре</a>
+                            </li>
+                            <li class="submenu__item">
+                              <a href="#">Быстрое вытрезвление</a>
+                            </li>
+                            <li class="submenu__item">
+                              <a href="#">Снятие похмелья</a>
+                            </li>
+                          </ul>
+                        </div>
+                      </li>
+                      <li class="main-navigation__item">
+                        <a class="main-navigation__link" href="#">Кодирование</a>
+                        <div class="submenu">
+                          <ul class="submenu__list">
+                            <li class="submenu__item">
+                              <a href="#">На дому</a>
+                            </li>
+                            <li class="submenu__item">
+                              <a href="#">В стационаре</a>
+                            </li>
+                            <li class="submenu__item">
+                              <a href="#">Быстрое вытрезвление</a>
+                            </li>
+                            <li class="submenu__item">
+                              <a href="#">Снятие похмелья</a>
+                            </li>
+                            <li class="submenu__item">
+                              <a href="#">Снятие похмелья</a>
+                            </li>
+                          </ul>
+                        </div>
+                      </li>
+                      <li class="main-navigation__item">
+                        <a class="main-navigation__link" href="#">Реабилитация</a>
+                        <div class="submenu">
+                          <ul class="submenu__list">
+                            <li class="submenu__item">
+                              <a href="#">На дому</a>
+                            </li>
+                            <li class="submenu__item">
+                              <a href="#">В стационаре</a>
+                            </li>
+                            <li class="submenu__item">
+                              <a href="#">Быстрое вытрезвление</a>
+                            </li>
+                            <li class="submenu__item">
+                              <a href="#">Снятие похмелья</a>
+                            </li>
+                            <li class="submenu__item">
+                              <a href="#">Снятие похмелья</a>
+                            </li>
+                            <li class="submenu__item">
+                              <a href="#">Снятие похмелья</a>
+                            </li>
+                          </ul>
+                        </div>
+                      </li>
+                      <li class="main-navigation__item">
+                        <a class="main-navigation__link" href="#">О клинике</a>
+                        <div class="submenu">
+                          <ul class="submenu__list">
+                            <li class="submenu__item">
+                              <a href="#">Врачи</a>
+                            </li>
+                            <li class="submenu__item">
+                              <a href="#">Лицензии</a>
+                            </li>
+                            <li class="submenu__item">
+                              <a href="#">Отзывы</a>
+                            </li>
+                            <li class="submenu__item">
+                              <a href="#">Фотогалерея</a>
+                            </li>
+                          </ul>
+                        </div>
+                      </li>
+                      <li class="main-navigation__item">
+                        <a class="main-navigation__link" href="#">Цены</a>
+                      </li>
+                      <li class="main-navigation__item">
+                        <a class="main-navigation__link" href="#">Контакты</a>
+                      </li>
+                    </ul>
+                  </nav>
+      
+                  <div class="header__menu-wrapper">
+                    <div class="socials">
+                      <a class="socials__link" href="#">
+                        <svg class="socials__icon" width="24" height="24" role="img" aria-label="Ссылка на Вконтакте">
+                          <use href="assets/img/icons/stack.svg#vk"></use>
+                        </svg>
+                      </a>
+                      <a class="socials__link" href="#" aria-label="Ссылка на Одноклассники">
+                        <svg class="socials__icon" width="24" height="24" role="img">
+                          <use href="assets/img/icons/stack.svg#okru"></use>
+                        </svg>
+                      </a>
+                    </div>
+                    <div class="mobile-wrapper">
+                      <a class="mobile-wrapper__phone" href="tel:+74950000000">+7 (495) 000-00-00</a>
+                      <button class="button button--icon button--round popup-btn" type="button" data-path="popup__call">Вызвать врача</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+      
+            </div>
+          </header>        <section class="not-found inner-page">
+          <div class="container">
+            <div class="not-found__wrapper">
+              <p class="not-found__404">404</p>
+              <p class="not-found__title title">Страница<br>не найдена</p>
+              <p>К сожалению, запрашиваемая страница не найдена или была перемещена.<br>Вернитесь на главную, и мы поможем вам найти нужное.</p>
+              <a class="button" href="/">на главную</a>
+            </div>
+          </div>
+        </section>  
+      </div>
+      </div>
+      <footer class="footer back-dark">
+        <div class="container">
+          <div class="footer__wrapper">
+            <div class="footer__left">
+              <a class="footer__logo logo" href="/">
+                <picture>
+                  <img class="logo__img" src="assets/img/logo.png" width="56" height="56" alt="Логотип" loading="lazy">
+                </picture>
+                <picture>
+                  <img class="logo__text" src="assets/img/footer-logo-text.png" width="183" height="44" alt="Логотип"
+                    loading="lazy">
+                </picture>
+              </a>
+              <form class="form search">
+                <label class="form__label">
+                  <input type="search" placeholder="Поиск" required="" class="search__input input">
+                </label>
+                <div class="search__wrapper">
+                  <ul class="search__list">
+                    <li>
+                      <span>Услуги</span>
+                      <a href="#">Вывод из запоя в стационаре</a>
+                    </li>
+                    <li>
+                      <span>Услуги</span>
+                      <a href="#">Вывод из запоя в стационаре</a>
+                    </li>
+                    <li>
+                      <span>Услуги</span>
+                      <a href="#">Вывод из запоя в стационаре</a>
+                    </li>
+                  </ul>
+                </div>
+                <div class="search__wrapper--error">
+                  <p>Ничего не найдено</p>
+                </div>
+              </form>
+      
+              <div class="footer__license">
+                <svg class="footer__icon" width="85" height="85" role="img">
+                  <use href="assets/img/icons/stack.svg#med"></use>
+                </svg>
+      
+                <p>ООО «АлкоДоктор» | ИНН: 7712345678<br>Лицензия: № ЛО-77-01-012345<br>г. Москва, Ленинский пр-т, 42</p>
+                <p>Представленная на сайте информация носит исключительно ознакомительный характер и не является публичной
+                  офертой, предусмотренной ч. 2 ст. 437 Гражданского кодекса Российской Федерации. Актуальные цены на услуги
+                  уточняйте, пожалуйста, у администрации клиники.</p>
+              </div>
+      
+              <div class="footer__pay pay">
+                <p class="pay__title">Способы оплаты</p>
+                <ul class="pay__list">
+                  <li class="pay__item">
+                    <svg width="80" height="50" role="img">
+                      <use href="assets/img/icons/stack.svg#visa"></use>
+                    </svg>
+                  </li>
+                  <li class="pay__item">
+                    <svg width="80" height="57" role="img">
+                      <use href="assets/img/icons/stack.svg#mastercard"></use>
+                    </svg>
+                  </li>
+                  <li class="pay__item">
+                    <svg width="80" height="50" role="img">
+                      <use href="assets/img/icons/stack.svg#mir"></use>
+                    </svg>
+                  </li>
+                </ul>
+              </div>
+            </div>
+      
+            <div class="footer__right">
+              <div class="footer__right-wrapper">
+                <div class="socials">
+                  <a class="socials__link" href="#">
+                    <svg class="socials__icon" width="32" height="32" role="img" aria-label="Ссылка на Вконтакте">
+                      <use href="assets/img/icons/stack.svg#vk"></use>
+                    </svg>
+                  </a>
+                  <a class="socials__link" href="#" aria-label="Ссылка на Одноклассники">
+                    <svg class="socials__icon" width="32" height="32" role="img">
+                      <use href="assets/img/icons/stack.svg#okru"></use>
+                    </svg>
+                  </a>
+                </div>
+                <div class="footer__right-phone">
+                  <a href="tel:+74950000000">+7 (495) 000-00-00</a>
+                  <button class="footer__button button button--phone popup-btn" type="button" data-path="popup__call">
+                    Заказать обратный звонок
+                  </button>
+                </div>
+              </div>
+      
+              <nav class="footer__nav">
+                <div class="footer__nav-wrapper">
+                  <p class="footer__title">Вывод из запоя</p>
+                  <ul class="footer__list">
+                    <li>
+                      <a href="">На дому</a>
+                    </li>
+                    <li>
+                      <a href="#">В стационаре</a>
+                    </li>
+                    <li>
+                      <a href="#">Капельница от похмелья</a>
+                    </li>
+                    <li>
+                      <a href="">На дому</a>
+                    </li>
+                    <li>
+                      <a href="#">В стационаре</a>
+                    </li>
+                  </ul>
+                </div>
+                <div class="footer__nav-wrapper">
+                  <p class="footer__title">Детоксикация</p>
+                  <ul class="footer__list">
+                    <li>
+                      <a href="">На дому</a>
+                    </li>
+                    <li>
+                      <a href="#">В стационаре</a>
+                    </li>
+                    <li>
+                      <a href="#">Капельница от похмелья</a>
+                    </li>
+                    <li>
+                      <a href="">На дому</a>
+                    </li>
+                    <li>
+                      <a href="#">В стационаре</a>
+                    </li>
+                  </ul>
+                </div>
+                <div class="footer__nav-wrapper">
+                  <p class="footer__title">Кодирование</p>
+                  <ul class="footer__list">
+                    <li>
+                      <a href="">На дому</a>
+                    </li>
+                    <li>
+                      <a href="#">В стационаре</a>
+                    </li>
+                    <li>
+                      <a href="#">Капельница от похмелья</a>
+                    </li>
+                    <li>
+                      <a href="">На дому</a>
+                    </li>
+                    <li>
+                      <a href="#">В стационаре</a>
+                    </li>
+                  </ul>
+                </div>
+                <div class="footer__nav-wrapper">
+                  <p class="footer__title">Нарколог на дом</p>
+                  <ul class="footer__list">
+                    <li>
+                      <a href="">На дому</a>
+                    </li>
+                    <li>
+                      <a href="#">В стационаре</a>
+                    </li>
+                    <li>
+                      <a href="#">Капельница от похмелья</a>
+                    </li>
+                    <li>
+                      <a href="">На дому</a>
+                    </li>
+                    <li>
+                      <a href="#">В стационаре</a>
+                    </li>
+                    <li>
+                      <a href="#">Капельница от похмелья</a>
+                    </li>
+                    <li>
+                      <a href="">На дому</a>
+                    </li>
+                    <li>
+                      <a href="#">В стационаре</a>
+                    </li>
+                    <li>
+                      <a href="#">Капельница от похмелья</a>
+                    </li>
+                  </ul>
+                </div>
+                <div class="footer__nav-wrapper">
+                  <p class="footer__title">Капельница</p>
+                  <ul class="footer__list">
+                    <li>
+                      <a href="">На дому</a>
+                    </li>
+                    <li>
+                      <a href="#">В стационаре</a>
+                    </li>
+                    <li>
+                      <a href="#">Капельница от похмелья</a>
+                    </li>
+                  </ul>
+                </div>
+                <div class="footer__nav-wrapper">
+                  <p class="footer__title">Консультация</p>
+                  <ul class="footer__list">
+                    <li>
+                      <a href="">На дому</a>
+                    </li>
+                    <li>
+                      <a href="#">В стационаре</a>
+                    </li>
+                    <li>
+                      <a href="#">Капельница от похмелья</a>
+                    </li>
+                  </ul>
+                </div>
+                <div class="footer__nav-wrapper">
+                  <p class="footer__title">Реабилитация</p>
+                  <ul class="footer__list">
+                    <li>
+                      <a href="">На дому</a>
+                    </li>
+                    <li>
+                      <a href="#">В стационаре</a>
+                    </li>
+                    <li>
+                      <a href="#">Капельница от похмелья</a>
+                    </li>
+                  </ul>
+                </div>
+                <div class="footer__nav-wrapper">
+                  <p class="footer__title">Информация</p>
+                  <ul class="footer__list">
+                    <li>
+                      <a href="">О клинике</a>
+                    </li>
+                    <li>
+                      <a href="">Частые вопросы</a>
+                    </li>
+                    <li>
+                      <a href="">Врачи</a>
+                    </li>
+                    <li>
+                      <a href="">Блог</a>
+                    </li>
+                    <li>
+                      <a href="#">Лицензии</a>
+                    </li>
+                    <li>
+                      <a href="#">Контакты</a>
+                    </li>
+                    <li>
+                      <a href="#">Акции</a>
+                    </li>
+                    <li>
+                      <a href="#">Карта сайта</a>
+                    </li>
+                  </ul>
+                </div>
+              </nav>
+            </div>
+          </div>
+          <div class="footer__copy">
+            <p>© 2026 АлкоДоктор. Все права защищены.</p>
+            <a href="#">Политика конфиденциальности</a>
+            <a href="#">Согласие на обработку персональных данных</a>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <p>ИМЕЮТСЯ ПРОТИВОПОКАЗАНИЯ, НЕОБХОДИМА КОНСУЛЬТАЦИЯ СПЕЦИАЛИСТА. 18+</p>
+        </div>
+      </footer>
+      
+      <div class="popup popup--call" data-target="popup__call">
+        <div class="popup__body">
+          <div class="popup__content">
+            <button class="popup__close" aria-label="Закрыть">
+              <svg width="24" height="24" role="img">
+                <use href="assets/img/icons/stack.svg#popup-close"></use>
+              </svg>
+            </button>
+            <div class="popup__title">Начните путь к выздоровлению <span>с бесплатной консультации</span></div>
+            <p class="lead">Оставьте свой номер телефона, и мы перезвоним вам</p>
+            <div class="popup__form">
+              <form class="form" method="post">
+                <label class="form__label">
+                  <input class="form__input input" type="text" name="params[name][]" placeholder="Ваше имя" required>
+                </label>
+                <label class="form__label">
+                  <input class="form__input input" type="tel" name="params[phone][]" placeholder="+ 7 (___) ___-__-__"
+                    required>
+                </label>
+                <label class="form__label--agree">
+                  <span class="form__agree">Нажимая кнопку, вы соглашаетесь с <a href="/policy/">политикой
+                      конфиденциальности</a></span>
+                </label>
+                <button class="form__button button" type="submit">Перезвоните мне</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="popup" data-target="popup__change">
+        <div class="popup__body">
+          <div class="popup__content popup-change">
+            <button class="popup__close" aria-label="Закрыть">
+              <svg width="24" height="24" role="img">
+                <use href="assets/img/icons/stack.svg#popup-close"></use>
+              </svg>
+            </button>
+            <div class="popup__title original-title">Начните путь к выздоровлению <span>с бесплатной консультации</span></div>
+            <p class="lead">Оставьте свой номер телефона, и мы перезвоним вам</p>
+            <div class="popup__form">
+              <form class="form" method="post">
+                <label class="form__label">
+                  <input class="form__input input" type="text" name="params[name][]" placeholder="Ваше имя" required>
+                </label>
+                <label class="form__label">
+                  <input class="form__input input" type="tel" name="params[phone][]" placeholder="+ 7 (___) ___-__-__"
+                    required>
+                </label>
+                <label class="form__label--agree">
+                  <span class="form__agree">Нажимая кнопку, вы соглашаетесь с <a href="/policy/">политикой
+                      конфиденциальности</a></span>
+                </label>
+                <button class="form__button button" type="submit">Перезвоните мне</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="popup popup-responce" data-modal-ok="result-wrapper" data-modal-open="open active">
+        <div class="popup__body">
+          <div class="popup__content">
+            <button class="popup__close" aria-label="Закрыть">
+              <svg width="24" height="24" role="img">
+                <use href="assets/img/icons/stack.svg#popup-close"></use>
+              </svg>
+            </button>
+            <svg width="72" height="72" role="img">
+              <use href="assets/img/icons/stack.svg#popup-ok"></use>
+            </svg>
+            <div class="popup__title">Заявка успешно отправлена!</div>
+            <div class="result-wrapper"></div>
+            <a href="/" class="button button-back">Хорошо</a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="popup popup-responce" data-modal-err="result-wrapper" data-modal-open="open active">
+        <div class="popup__body">
+          <div class="popup__content">
+            <button class="popup__close" aria-label="Закрыть">
+              <svg width="24" height="24" role="img">
+                <use href="assets/img/icons/stack.svg#popup-close"></use>
+              </svg>
+            </button>
+            <svg width="72" height="72" role="img">
+              <use href="assets/img/icons/stack.svg#popup-err"></use>
+            </svg>
+            <div class="popup__title">При отправке произошла ошибка</div>
+            <div class="result-wrapper"></div>
+            <a href="/" class="button button-back">Попробовать ещё раз</a>
+          </div>
+        </div>
+      </div>
+      
+      <button class="scroll-top" type="button" aria-label="Скролл наверх"></button>    </div>
+    <script src="assets/js/build/fancybox.min.js" defer></script>
+    <script src="assets/js/build/swiper-bundle.min.js" defer></script>
+    <!-- <script src="assets/js/sourcebuster.min.js" defer></script>
+    <script src="assets/js/request.js" defer></script> -->
+    <script src="assets/js/main.js" defer></script>
+</body>
+
+</html>
